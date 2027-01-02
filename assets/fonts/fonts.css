@@ -1,0 +1,5 @@
+/* Saira (SIL Open Font License 1.1, see OFL.txt), served from our own domain: no request to Google. Variable font, weight 100-900 and width 50-125, Latin subset. */
+@font-face { font-family: "Saira"; font-style: normal; font-weight: 100 900; font-stretch: 50% 125%; font-display: swap;
+  src: url("Saira-latin.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-style: italic; font-weight: 100 900; font-stretch: 50% 125%; font-display: swap;
+  src: url("Saira-Italic-latin.woff2") format("woff2"); }
